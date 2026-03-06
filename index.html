@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LibraryOS — Smart Library Management System</title>
+  <meta name="description"
+    content="LibraryOS is a personal demo project — a smart library management system to track books, manage borrowers, and gain insights — all in one beautiful interface.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ==============================
+       NAVBAR
+  ================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a class="nav-brand" href="#home">
+        <span class="brand-icon">📘</span>
+        <span class="brand-name">Library<span class="brand-accent">OS</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+
+        <li><a href="#app" class="nav-link">Launch App</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="nav-theme-btn" id="globalThemeBtn" title="Toggle dark mode">🌙</button>
+        <a href="#app" class="nav-cta">
+          <span>Open Library</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==============================
+       HERO SECTION
+  ================================ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        A personal demo project
+      </div>
+      <h1 class="hero-title">
+        The Smart Way to<br>
+        <span class="hero-title-highlight">Manage Your Library</span>
+      </h1>
+      <p class="hero-subtitle">
+        LibraryOS brings powerful book tracking, borrower management, real-time insights,
+        and elegant reporting — in one seamless platform designed for modern libraries.
+      </p>
+      <div class="hero-actions">
+        <a href="#app" class="btn-hero-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="3" />
+            <path d="M9 12h6M12 9v6" />
+          </svg>
+          Launch Library App
+        </a>
+        <a href="#how-it-works" class="btn-hero-secondary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 8v4l3 3" />
+          </svg>
+          See How It Works
+        </a>
+      </div>
+
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-mockup">
+        <div class="mockup-topbar">
+          <span class="mockup-dot red"></span>
+          <span class="mockup-dot yellow"></span>
+          <span class="mockup-dot green"></span>
+          <span class="mockup-title">LibraryOS Dashboard</span>
+        </div>
+        <div class="mockup-body">
+          <div class="mockup-stat-row">
+            <div class="mockup-stat-box">
+              <span class="mockup-stat-label">Total Books</span>
+              <span class="mockup-stat-num" style="color:#6366f1;">247</span>
+            </div>
+            <div class="mockup-stat-box">
+              <span class="mockup-stat-label">Available</span>
+              <span class="mockup-stat-num" style="color:#22c55e;">189</span>
+            </div>
+            <div class="mockup-stat-box">
+              <span class="mockup-stat-label">Issued</span>
+              <span class="mockup-stat-num" style="color:#f97316;">58</span>
+            </div>
+          </div>
+          <div class="mockup-table">
+            <div class="mockup-row header-row">
+              <span>Book Title</span><span>Status</span><span>Due</span>
+            </div>
+            <div class="mockup-row">
+              <span>Clean Code</span>
+              <span class="pill available">Available</span>
+              <span>—</span>
+            </div>
+            <div class="mockup-row">
+              <span>The Pragmatic Dev</span>
+              <span class="pill issued">Issued</span>
+              <span>Mar 10</span>
+            </div>
+            <div class="mockup-row">
+              <span>Data Structures</span>
+              <span class="pill available">Available</span>
+              <span>—</span>
+            </div>
+            <div class="mockup-row">
+              <span>Deep Learning</span>
+              <span class="pill issued">Issued</span>
+              <span>Mar 15</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-chevron"></div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       TRUST STRIP
+  ================================ -->
+  <section class="trust-strip">
+    <div class="trust-container">
+      <p class="trust-label">Trusted by schools, universities & public libraries</p>
+      <div class="trust-logos">
+        <div class="trust-logo">🏫 City Public Library</div>
+        <div class="trust-logo">🎓 National University</div>
+        <div class="trust-logo">📖 ReadMore Institute</div>
+        <div class="trust-logo">🏛️ Central Archives</div>
+        <div class="trust-logo">📚 Scholar House</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       FEATURES SECTION
+  ================================ -->
+  <section class="features-section" id="features">
+    <div class="section-container">
+      <div class="section-badge">Core Features</div>
+      <h2 class="section-title">Everything Your Library Needs</h2>
+      <p class="section-subtitle">
+        LibraryOS handles the full lifecycle of your book collection — from adding and cataloguing
+        to issuing, tracking, and returning — with zero friction.
+      </p>
+
+      <div class="features-grid">
+        <div class="feature-card feature-card-highlight">
+          <div class="feature-icon-wrap" style="background: linear-gradient(135deg, #6366f1, #8b5cf6);">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 016.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z" />
+            </svg>
+          </div>
+          <h3>Book Catalogue</h3>
+          <p>Add, edit, and organise your entire book collection with titles, authors, tags, and real-time status. Never
+            lose track of a single volume.</p>
+          <ul class="feature-list">
+            <li>Unlimited book entries</li>
+            <li>Custom tag system</li>
+            <li>Instant search & filter</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap" style="background: linear-gradient(135deg, #0ea5e9, #22d3ee);">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+            </svg>
+          </div>
+          <h3>Borrower Management</h3>
+          <p>Track exactly who has each book — name, phone, address, issue date, and return deadline — all stored
+            securely.</p>
+          <ul class="feature-list">
+            <li>Full borrower profiles</li>
+            <li>Contact info storage</li>
+            <li>Due-date tracking</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap" style="background: linear-gradient(135deg, #f59e0b, #f97316);">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+            </svg>
+          </div>
+          <h3>Live Dashboard</h3>
+          <p>Your personal library command centre. See total books, available/issued counts, and collection health at a
+            glance.</p>
+          <ul class="feature-list">
+            <li>Real-time stat counters</li>
+            <li>Quick action buttons</li>
+            <li>Collection overview</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap" style="background: linear-gradient(135deg, #22c55e, #16a34a);">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <circle cx="11" cy="11" r="8" />
+              <path d="M21 21l-4.35-4.35" />
+            </svg>
+          </div>
+          <h3>Smart Search</h3>
+          <p>Find any book instantly by title, author, borrower name, phone number, address, or custom tag — across your
+            entire catalogue.</p>
+          <ul class="feature-list">
+            <li>Multi-field search</li>
+            <li>Tag-based filtering</li>
+            <li>Status filters</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap" style="background: linear-gradient(135deg, #ec4899, #db2777);">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <path d="M9 11l3 3L22 4" />
+              <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" />
+            </svg>
+          </div>
+          <h3>Issue & Return Flow</h3>
+          <p>A guided, step-by-step flow for issuing books to borrowers and marking them as returned — clean, fast,
+            mistake-proof.</p>
+          <ul class="feature-list">
+            <li>Guided issue wizard</li>
+            <li>One-click returns</li>
+            <li>Confirmation prompts</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap" style="background: linear-gradient(135deg, #64748b, #334155);">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h3>Local Data Storage</h3>
+          <p>Your library data stays private on your device — no cloud accounts, no servers, no subscriptions. 100%
+            accessible offline.</p>
+          <ul class="feature-list">
+            <li>Offline-first design</li>
+            <li>Data persists forever</li>
+            <li>Zero dependencies</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       HOW IT WORKS
+  ================================ -->
+  <section class="how-section" id="how-it-works">
+    <div class="section-container">
+      <div class="section-badge">Process</div>
+      <h2 class="section-title">How LibraryOS Works</h2>
+      <p class="section-subtitle">
+        Managing a library shouldn't be complicated. LibraryOS follows a simple,
+        intuitive three-step cycle that keeps your collection perfectly organised.
+      </p>
+
+      <div class="steps-wrapper">
+        <div class="steps-line"></div>
+        <div class="steps-grid">
+
+          <div class="step-card" data-step="1">
+            <div class="step-number">01</div>
+            <div class="step-icon">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </div>
+            <h3>Add Your Books</h3>
+            <p>Enter the book title and author to add it to your catalogue. Optionally attach tags like "Fiction",
+              "Science", or "Reference" for easy filtering later.</p>
+            <div class="step-detail">
+              <span class="step-detail-item">📝 Title &amp; Author</span>
+              <span class="step-detail-item">🏷️ Custom Tags</span>
+              <span class="step-detail-item">✅ Instant Save</span>
+            </div>
+          </div>
+
+          <div class="step-card" data-step="2">
+            <div class="step-number">02</div>
+            <div class="step-icon">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+              </svg>
+            </div>
+            <h3>Issue to a Borrower</h3>
+            <p>When someone wants a book, click "Issue". Enter their name, phone, address, and the expected return date.
+              The book is marked issued instantly.</p>
+            <div class="step-detail">
+              <span class="step-detail-item">👤 Borrower Info</span>
+              <span class="step-detail-item">📅 Due Date</span>
+              <span class="step-detail-item">🔒 Status Updates</span>
+            </div>
+          </div>
+
+          <div class="step-card" data-step="3">
+            <div class="step-number">03</div>
+            <div class="step-icon">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+              </svg>
+            </div>
+            <h3>Return &amp; Track</h3>
+            <p>When the book comes back, click "Return". The status flips to Available. View your Issued Books list
+              anytime to see everything that's outstanding.</p>
+            <div class="step-detail">
+              <span class="step-detail-item">🔄 One-Click Return</span>
+              <span class="step-detail-item">📊 Live Tracking</span>
+              <span class="step-detail-item">📋 Issued Reports</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <!-- ==============================
+       FAQ SECTION
+  ================================ -->
+  <section class="faq-section">
+    <div class="section-container">
+      <div class="section-badge">FAQ</div>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-grid">
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Is LibraryOS completely free?</span>
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5">
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! LibraryOS is 100% free with no hidden costs, subscriptions, or premium tiers. All features are
+              available to everyone, forever.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Where is my data stored?</span>
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5">
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>All your library data is stored locally in your browser using localStorage. It never leaves your device —
+              no servers, no cloud, complete privacy.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Can I use it offline?</span>
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5">
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. Once the page loads, LibraryOS works fully offline. The app doesn't need an internet
+              connection to manage books or borrowers.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How many books can I add?</span>
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5">
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>There is no limit imposed by LibraryOS. You can add as many books as your browser's localStorage supports
+              (typically 5–10 MB, enough for thousands of entries).</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>What information can I store about borrowers?</span>
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5">
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>For each borrower, you can store their full name, phone number, address, issue date, and expected return
+              date. This makes it easy to contact them if needed.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Can I search by borrower details?</span>
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5">
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! The search bar lets you find books by borrower name, phone number, address, or any custom tags
+              you've assigned — in real time.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       CTA SECTION
+  ================================ -->
+  <section class="cta-section">
+    <div class="cta-bg">
+      <div class="cta-orb cta-orb-1"></div>
+      <div class="cta-orb cta-orb-2"></div>
+    </div>
+    <div class="cta-content">
+      <h2>Ready to Modernise Your Library?</h2>
+      <p>Join hundreds of people using LibraryOS to save time, reduce errors, and manage books the smart way. No
+        sign-up required — just open and use.</p>
+      <a href="#app" class="btn-cta">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="3" width="18" height="18" rx="3" />
+          <path d="M9 12h6M12 9v6" />
+        </svg>
+        Get Started Now — It's Free
+      </a>
+    </div>
+  </section>
+
+  <!-- ==============================
+       THE LIBRARY APP
+  ================================ -->
+  <section class="app-section" id="app">
+    <div class="app-section-header">
+      <div class="section-badge">Live Application</div>
+      <h2 class="section-title">Your Library, Right Here</h2>
+      <p class="section-subtitle">Use the full LibraryOS application below. All data is saved locally in your browser —
+        no account needed.</p>
+    </div>
+
+    <div class="app-wrapper">
+      <div class="app" id="appRoot">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+          <div class="sidebar-header">
+            <span class="sidebar-logo">📘</span>
+            <h2 class="sidebar-title">Library<span style="color:#818cf8;">OS</span></h2>
+          </div>
+          <nav class="sidebar-nav">
+            <ul>
+              <li class="nav-item active" data-section="dashboardSection">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="7" height="7" />
+                  <rect x="14" y="3" width="7" height="7" />
+                  <rect x="14" y="14" width="7" height="7" />
+                  <rect x="3" y="14" width="7" height="7" />
+                </svg>
+                Dashboard
+              </li>
+              <li class="nav-item" data-section="booksSection">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 19.5A2.5 2.5 0 016.5 17H20" />
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z" />
+                </svg>
+                Books
+              </li>
+              <li class="nav-item" data-section="issuedSection">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                </svg>
+                Issued
+              </li>
+            </ul>
+          </nav>
+          <div class="sidebar-footer">
+            <button class="theme-toggle" id="themeToggle" type="button">🌙 Dark mode</button>
+          </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main">
+
+          <!-- DASHBOARD -->
+          <section id="dashboardSection" class="section visible">
+            <header class="topbar">
+              <div class="topbar-text">
+                <h1>Library Dashboard</h1>
+                <p class="topbar-subtitle">Track books and borrowing activity with smart insights.</p>
+              </div>
+              <div class="topbar-meta">
+                <span id="totalBooksBadge" class="badge">0 books</span>
+              </div>
+            </header>
+            <section class="stats">
+              <article class="stat-card">
+                <h3>Total Books</h3>
+                <p id="totalBooks">0</p>
+              </article>
+              <article class="stat-card">
+                <h3>Available</h3>
+                <p id="availableBooks">0</p>
+              </article>
+              <article class="stat-card">
+                <h3>Issued</h3>
+                <p id="issuedBooks">0</p>
+              </article>
+            </section>
+            <section class="extra-widgets">
+              <article class="card">
+                <h2>Quick Actions</h2>
+                <button type="button" class="btn-primary" id="quickAddBookBtn">+ Add a new book</button>
+                <button type="button" class="btn-secondary" id="viewIssuedBtn">View issued list</button>
+              </article>
+              <article class="card">
+                <h2>Summary</h2>
+                <ul class="summary-list">
+                  <li><span class="dot dot-total"></span><span>Total books:</span> <strong id="summaryTotal">0</strong>
+                  </li>
+                  <li><span class="dot dot-available"></span><span>Available:</span> <strong
+                      id="summaryAvailable">0</strong></li>
+                  <li><span class="dot dot-issued"></span><span>Issued:</span> <strong id="summaryIssued">0</strong>
+                  </li>
+                </ul>
+              </article>
+              <article class="card highlight-card">
+                <h2>COLLECTION SIZE</h2>
+                <p class="highlight-number">1000+ BOOKS</p>
+                <p class="field-hint">Large and growing library collection.</p>
+              </article>
+            </section>
+          </section>
+
+          <!-- BOOKS -->
+          <section id="booksSection" class="section">
+            <header class="section-header">
+              <h2>Manage Books</h2>
+              <p>Add, search, update status, and remove books from your library.</p>
+            </header>
+            <section class="grid">
+              <article class="card">
+                <h2>Add Book</h2>
+                <label class="field">
+                  <span>Title</span>
+                  <input type="text" id="title" placeholder="Book title">
+                </label>
+                <label class="field">
+                  <span>Author</span>
+                  <input type="text" id="author" placeholder="Author name">
+                </label>
+                <button type="button" class="btn-primary" id="addBookBtn">Add Book</button>
+                <p class="field-hint" id="addBookHint"></p>
+              </article>
+              <article class="card">
+                <h2>Search &amp; Filter</h2>
+                <label class="field">
+                  <span>Search</span>
+                  <input type="text" id="search" placeholder="Search by title, author, person name, phone or tag">
+                </label>
+                <label class="field">
+                  <span>Filter status</span>
+                  <select id="statusFilter">
+                    <option value="all">All</option>
+                    <option value="available">Available</option>
+                    <option value="issued">Issued</option>
+                  </select>
+                </label>
+              </article>
+            </section>
+            <section class="card table-card">
+              <header class="table-header">
+                <h2>Library Books</h2>
+                <span class="table-meta" id="booksCountLabel">0 books</span>
+              </header>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Book</th>
+                    <th>Author</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="bookList"></tbody>
+              </table>
+              <p class="empty-hint" id="booksEmptyState" hidden>No books yet. Add your first book using the form above.
+              </p>
+            </section>
+          </section>
+
+          <!-- ISSUED -->
+          <section id="issuedSection" class="section">
+            <header class="section-header">
+              <h2>Issued Books</h2>
+              <p>See all books that are currently issued.</p>
+            </header>
+            <section class="card table-card">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Title</th>
+                    <th>Person</th>
+                    <th>Phone</th>
+                    <th>Issued On</th>
+                    <th>Submit By</th>
+                  </tr>
+                </thead>
+                <tbody id="issuedList"></tbody>
+              </table>
+              <p class="empty-hint" id="issuedEmptyState" hidden>No books are issued right now.</p>
+            </section>
+          </section>
+
+        </main>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       FOOTER
+  ================================ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span>📘</span>
+          <span>Library<span class="brand-accent">OS</span></span>
+        </div>
+        <p class="footer-tagline">Smart library management for the modern world. Free, private, and always available.
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+            </svg>
+          </a>
+          <a href="#" class="footer-social" aria-label="Twitter">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#stats">Stats</a></li>
+          <li><a href="#app">Launch App</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="#how-it-works">Getting Started</a></li>
+          <li><a href="#features">Book Management</a></li>
+          <li><a href="#features">Borrower Tracking</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Open Source</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 LibraryOS. Built with ❤️ for libraries everywhere. All rights reserved.</p>
+      <p class="footer-bottom-right">
+        <a href="#home">Back to top ↑</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // ======== NAVBAR SCROLL EFFECT ========
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 60) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+      // Active link highlighting
+      const sections = ['home', 'features', 'how-it-works', 'stats', 'app'];
+      let current = '';
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && window.scrollY >= el.offsetTop - 120) current = id;
+      });
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // ======== HAMBURGER ========
+    const hamburger = document.getElementById('navHamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      hamburger.classList.toggle('open');
+    });
+
+    // ======== GLOBAL THEME TOGGLE ========
+    const globalThemeBtn = document.getElementById('globalThemeBtn');
+    globalThemeBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      const isDark = document.body.classList.contains('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+      globalThemeBtn.textContent = isDark ? '☀️' : '🌙';
+      const themeToggle = document.getElementById('themeToggle');
+      if (themeToggle) themeToggle.textContent = isDark ? '☀️ Light mode' : '🌙 Dark mode';
+    });
+    // Sync initial state
+    if (localStorage.getItem('theme') === 'dark') {
+      globalThemeBtn.textContent = '☀️';
+    }
+
+    // ======== FAQ ACCORDION ========
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        document.querySelectorAll('.faq-question').forEach(b => {
+          b.setAttribute('aria-expanded', 'false');
+          b.closest('.faq-item').classList.remove('open');
+        });
+        if (!expanded) {
+          btn.setAttribute('aria-expanded', 'true');
+          btn.closest('.faq-item').classList.add('open');
+        }
+      });
+    });
+
+    // ======== ANIMATED COUNTERS ========
+    function animateCounter(el) {
+      const target = parseInt(el.getAttribute('data-count'));
+      const duration = 2000;
+      const stepTime = 20;
+      const steps = duration / stepTime;
+      const increment = target / steps;
+      let current = 0;
+      const timer = setInterval(() => {
+        current += increment;
+        if (current >= target) {
+          current = target;
+          clearInterval(timer);
+        }
+        el.textContent = Math.floor(current).toLocaleString();
+      }, stepTime);
+    }
+    const statsObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.querySelectorAll('.stat-block-num').forEach(el => {
+            if (!el.classList.contains('counted')) {
+              el.classList.add('counted');
+              animateCounter(el);
+            }
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    const statsSection = document.querySelector('.stats-section');
+    if (statsSection) statsObserver.observe(statsSection);
+
+    // ======== SCROLL REVEAL ========
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    document.querySelectorAll('.feature-card, .step-card, .testimonial-card, .faq-item').forEach(el => {
+      el.classList.add('will-reveal');
+      revealObserver.observe(el);
+    });
+
+    // ======== SMOOTH SCROLL FOR ALL ANCHOR LINKS ========
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // Close mobile menu if open
+          navLinks.classList.remove('open');
+          hamburger.classList.remove('open');
+        }
+      });
+    });
+  </script>
+
+  <!-- ISSUE BOOK MODAL -->
+  <div id="issueModal" class="modal-overlay" style="display:none;">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div class="modal-header-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+          </svg>
+        </div>
+        <div style="flex:1;">
+          <h3 class="modal-title">Issue Book</h3>
+          <p id="issueModalBookName" class="modal-subtitle">Enter borrower details</p>
+        </div>
+        <button class="modal-close" id="issueModalClose" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <label class="field">
+          <span>Borrower Name</span>
+          <input type="text" id="issueName" placeholder="Full name" autocomplete="off">
+        </label>
+        <label class="field">
+          <span>Phone Number</span>
+          <input type="tel" id="issuePhone" placeholder="e.g. 9876543210" autocomplete="off">
+        </label>
+        <label class="field">
+          <span>Address</span>
+          <input type="text" id="issueAddress" placeholder="Street / Area" autocomplete="off">
+        </label>
+        <label class="field">
+          <span>Return Date</span>
+          <input type="date" id="issueReturnDate">
+        </label>
+        <p class="modal-error" id="issueError"></p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-secondary" id="issueModalCancel">Cancel</button>
+        <button class="btn-primary" id="issueModalConfirm">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M9 11l3 3L22 4" />
+          </svg>
+          Confirm Issue
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
